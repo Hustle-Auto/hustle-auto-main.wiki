@@ -1,5 +1,3 @@
-## Getting Started on Local Development
-
 1. Create env file
 
    ```js
