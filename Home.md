@@ -1,8 +1,24 @@
 #  :book: Welcome to the hustle-auto-main wiki!
 
+1. Create env file
 
+   ```js
+      NEXT_PUBLIC_GOOGLE_ANALYTICS=...
+      NEXT_PUBLIC_HUSTLE_AUTO_EMAIL=...
+      NEXT_PUBLIC_HUSTLE_AUTO_PHONE_NUMBER=...
+      NEXT_PUBLIC_UNDER_CONSTRUCTION=...
+   ```
 
+2. Install dependencies
 
+   ```bash
+   yarn install
+   ```
 
-- [Getting Started](https://github.com/Hustle-Auto/hustle-auto-main/wiki/Getting-Started-on-Local-Development)
-- [GCP](https://github.com/Hustle-Auto/hustle-auto-main/wiki/How-to-Setup-GCP-Storage-Bucket)
+3. Run the development server
+
+   ```bash
+      yarn dev
+   ```
+
+- Open [http://localhost:3000](http://localhost:3000)
